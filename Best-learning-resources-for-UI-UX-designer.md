@@ -50,7 +50,6 @@ If you are looking for some inspiration or just want some "inside" looks at a fe
 7. Mucho
 References:
 GOOGLE
-CREATIVEBLOQ
 -------------------------------------------------------------------------------------------------------------------
 
 Every app we looked at lets you organize your contacts into lists, add new contacts easily via a signup form or integrations with other apps, send beautifully formatted messages in a half-dozen clicks.If you're looking for a great way to send emails to all of your contacts, this is the chapter for you.
@@ -102,4 +101,3 @@ UI Space is a perfect place for UI design enthusiasts. It has an enormous collec
 
 References:
 GOOGLE
-FORBES
