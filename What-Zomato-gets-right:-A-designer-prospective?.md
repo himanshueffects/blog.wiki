@@ -16,3 +16,5 @@ As a UI/UX Designer prospective it is a great experience I recommend to download
 
 # References
 [nextbigwhat.com](https://www.nextbigwhat.com/zomato-app-review-297/)
+[https://www.quora.com/](https://www.quora.com/)
+[https://www.zomato.com/blog/product-before-pixels-a-product-thinking-workshop-for-designers?source=search_post](https://www.zomato.com/blog/)
