@@ -13,3 +13,6 @@ The only disappointing part of the entire Zomato experience is the way it handle
 
 Overall zomato application is very user friendly and shows up complete and accurate results. User experience is also amazing, neat and clean options with attractive flat colorful icons. This shows why zomato is the leader of the market and unique from the other competitors. 
 As a UI/UX Designer prospective it is a great experience I recommend to download this app and keep it on your phone. you will not be disappointed.
+
+# References
+[nextbigwhat.com](https://www.nextbigwhat.com/zomato-app-review-297/)
